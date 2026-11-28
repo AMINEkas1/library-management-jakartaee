@@ -1,4 +1,4 @@
-# 📚 Gestion de Bibliothèque — Système Web d'Emprunt de Livres
+#  Gestion de Bibliothèque — Système Web d'Emprunt de Livres
 
 ![Java](https://img.shields.io/badge/Java_17+-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Jakarta EE](https://img.shields.io/badge/Jakarta_EE-007396?style=flat&logo=java&logoColor=white)
@@ -14,7 +14,7 @@ Application web d'emprunt et de gestion de catalogue de livres développée en *
 
 ---
 
-## ✨ Fonctionnalités Principales
+## Fonctionnalités Principales
 
 - **Consultation du Catalogue :** Affichage dynamique des ouvrages disponibles et du nombre d'exemplaires en stock.
 - **Emprunt & Retour de Livres :** Gestion complète du cycle d'emprunt par utilisateur avec mise à jour immédiate des disponibilités.
@@ -25,7 +25,7 @@ Application web d'emprunt et de gestion de catalogue de livres développée en *
 
 ---
 
-## 🛠️ Stack Technique & Architecture
+##  Stack Technique & Architecture
 
 - **Backend :** Java 17+, Jakarta EE (`jakarta.servlet`), Servlets, Listeners.
 - **Frontend :** JSP (JavaServer Pages), JSTL (Jakarta Standard Tag Library), HTML5 / CSS3.
@@ -53,7 +53,7 @@ library-management-jakartaee/
 
 ---
 
-## 👨‍💻 Contributions Principales (Amine KASSEMI)
+##  Contributions Principales (Amine KASSEMI)
 
 - Conception des **modèles de données (JavaBeans)** et de la logique métier d'emprunt/restitution en mémoire.
 - Implémentation des **Servlets contrôleurs** et mise en place du pattern **PRG (Post-Redirect-Get)** pour fiabiliser la navigation.
@@ -61,7 +61,7 @@ library-management-jakartaee/
 
 ---
 
-## 🚀 Installation & Démarrage Rapide
+##  Installation & Démarrage Rapide
 
 ### Prérequis
 - **Java JDK 17+**
